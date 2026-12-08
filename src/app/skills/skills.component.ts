@@ -1,4 +1,3 @@
-import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
 
 interface SkillGroup {
@@ -10,7 +9,6 @@ interface SkillGroup {
 
 @Component({
   selector: 'app-skills',
-  imports: [CommonModule],
   templateUrl: './skills.component.html',
   styleUrl: './skills.component.css'
 })
@@ -88,4 +86,3 @@ export class SkillsComponent {
     }
   ];
 }
-

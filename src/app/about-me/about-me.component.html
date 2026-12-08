@@ -1,126 +1,53 @@
-<!-- <div id="particles-js" class="particles-background"></div>
-<div class="about-container">
-  <div class="image-container">
-    <img [src]="path" alt="My Image" />
-  </div>
-  <div class="text-container">
-    <h2>About Me</h2>
-    <p>
-      Hello! I am Mudigonda Mohan sai. I am passionate about Full  stack development and enjoy creating beautiful and functional applications.
-      My skills include Angular, Java Spring Boot, and more.
-    </p>
-    <div class="social-media-links">
-      <a href="https://github.com/Mudigonda45" target="_blank" aria-label="GitHub">
-        <fa-icon [icon]="faGithub"></fa-icon>
-      </a>
-      <a href="https://www.linkedin.com/in/yourusername" target="_blank" aria-label="LinkedIn">
-        <fa-icon [icon]="faLinkedin"></fa-icon>
-      </a>
-      <a href="https://www.instagram.com/yourusername" target="_blank" aria-label="Instagram">
-        <fa-icon [icon]="faInstagram"></fa-icon>
-      </a>
-      <a href="https://vsco.co/mohansaimudigonda/gallery" target="_blank" aria-label="Photography">
-        <fa-icon [icon]="faCameraRetro"></fa-icon>
-      </a>
-    </div>
-  </div>
-</div>
- -->
-
- <section class="about-section">
-
-  <div class="container">
-
+<section class="about-section" aria-labelledby="about-title">
+  <div class="about-shell">
     <div class="about-grid">
-
-      <!-- Left Side -->
-      <div class="profile-section">
-
-        <div class="image-wrapper">
-          <img src="assets/passphoto.jpg"
-           alt="Mohan Sai">
+      <div class="profile-card">
+        <div class="profile-image">
+          <img src="assets/passphoto.jpg" alt="Mohan Sai">
         </div>
-
-        <div class="experience-card">
-          <h3>2+</h3>
-          <p>Years Experience</p>
+        <div class="profile-caption">
+          <span class="profile-presence"></span>
+          <span>Based in Hyderabad, India</span>
         </div>
-
-        <div class="social-links">
-          <a href="https://github.com/Mudigonda45?tab=repositories" target="_blank" rel="noopener noreferrer">
-            <i class="fab fa-github"></i>
+        <div class="profile-socials" aria-label="Social links">
+          <a href="https://github.com/Mudigonda45" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fab fa-github" aria-hidden="true"></i>
           </a>
-
-          <a href="https://www.linkedin.com/in/mohan-sai-mudigonda/" target="_blank">
-            <i class="fab fa-linkedin"></i>
+          <a href="https://www.linkedin.com/in/mohan-sai-mudigonda/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fab fa-linkedin" aria-hidden="true"></i>
           </a>
-
-          <a href="mailto:mudigondamohansai@gmail.com">
-            <i class="fas fa-envelope"></i>
+          <a href="mailto:mudigondamohansai@gmail.com" aria-label="Email">
+            <i class="fas fa-envelope" aria-hidden="true"></i>
           </a>
         </div>
-
       </div>
 
-      <!-- Right Side -->
-      <div class="content-section">
-
-        <span class="section-tag">ABOUT ME</span>
-
-        <h1>
-          Building Scalable Applications
-          <span>With Java & Angular</span>
-        </h1>
-
-        <p class="intro">
-          Full Stack Java Developer with 2+ years of experience in building
-          enterprise-grade web applications using Java, Spring Boot,
-          Angular, REST APIs, Microservices, and Cloud technologies.
+      <div class="about-copy">
+        <span class="section-eyebrow">A little about me</span>
+        <h2 id="about-title">I turn ideas into reliable, useful software.</h2>
+        <p class="about-lead">
+          I’m a Full Stack Java Developer with 2+ years of experience building enterprise web applications and responsive interfaces.
         </p>
-
         <p>
-          I specialize in designing scalable backend systems, creating
-          responsive user interfaces, and delivering secure digital
-          solutions that solve real-world business problems.
+          I work across backend services and frontend experiences, using Java, Spring Boot, Angular, REST APIs, and cloud technologies. I enjoy solving practical problems, improving product usability, and learning new tools by building with them.
         </p>
 
-        <div class="tech-stack">
-
+        <div class="tech-stack" aria-label="Core technologies">
           <span>Java</span>
           <span>Spring Boot</span>
           <span>Angular</span>
+          <span>TypeScript</span>
+          <span>REST APIs</span>
           <span>Microservices</span>
-          <span>REST API</span>
-          <span>MySQL</span>
-          <span>AWS</span>
-          <span>Docker</span>
-          <span>Kafka</span>
-
+          <span>Cloud</span>
         </div>
 
-        <div class="stats">
-
-          <div class="stat-card">
-            <h3>10+</h3>
-            <p>Projects</p>
-          </div>
-
-          <div class="stat-card">
-            <h3>2+</h3>
-            <p>Years Exp</p>
-          </div>
-
-          <div class="stat-card">
-            <h3>100%</h3>
-            <p>Commitment</p>
-          </div>
-
-        </div>
-
+        <a class="focus-link" href="https://portfolio-watch-3gp.pages.dev/" target="_blank" rel="noopener noreferrer">
+          <span class="focus-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>
+          <span><strong>Currently building</strong><small>Portfolio Watch · portfolio analytics with AI-assisted market insights</small></span>
+          <i class="fa-solid fa-arrow-up-right-from-square focus-arrow" aria-hidden="true"></i>
+        </a>
       </div>
-
     </div>
-
   </div>
-
 </section>

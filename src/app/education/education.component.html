@@ -1,20 +1,22 @@
-<section class="education-section">
+<section class="education-section" aria-labelledby="education-title">
   <div class="education-shell">
-    <h2>Education</h2>
+    <div class="section-heading">
+      <span>Academic background</span>
+      <h2 id="education-title">Education</h2>
+      <p>The foundations behind my work in software engineering and information technology.</p>
+    </div>
 
     <div class="education-timeline">
-      <article class="timeline-item" *ngFor="let edu of educationDetails">
-        <div class="timeline-card">
-          <h3>{{ edu.degree }}</h3>
-          <p>{{ edu.highlight }}</p>
-          <strong>{{ edu.institution }}</strong>
-          <span>{{ edu.year }}</span>
-        </div>
-
-        <div class="timeline-dot">
-          <i class="fa-solid fa-check" aria-hidden="true"></i>
-        </div>
-      </article>
+      @for (edu of educationDetails; track edu.institution) {
+        <article class="education-item">
+          <div class="education-dot"><i class="fa-solid fa-check" aria-hidden="true"></i></div>
+          <div class="education-card">
+            <div class="education-period">{{ edu.year }}</div>
+            <h3>{{ edu.degree }} · {{ edu.highlight }}</h3>
+            <p>{{ edu.institution }}</p>
+          </div>
+        </article>
+      }
     </div>
   </div>
 </section>

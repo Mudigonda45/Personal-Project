@@ -1,4 +1,3 @@
-import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
 
 interface Experience {
@@ -12,8 +11,7 @@ interface Experience {
 @Component({
   selector: 'app-timeline',
   templateUrl: './timeline.component.html',
-  styleUrls: ['./timeline.component.css'],
-  imports:[CommonModule]
+  styleUrls: ['./timeline.component.css']
 })
 export class TimelineComponent {
   experiences: Experience[] = [

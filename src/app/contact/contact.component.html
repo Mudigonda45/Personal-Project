@@ -1,94 +1,75 @@
-<section class="contact-section">
-  <div class="section-header">
-    <div>
-      <span>Let's Connect</span>
-      <h2>Ready to start your next project? Let’s discuss how we can work together</h2>
-      <p>I'm currently available for new projects and collaborations. Send a message and let's turn your ideas into reality.</p>
-    </div>
-  </div>
-
-  <div class="contact-grid">
-    <div class="contact-panel">
-      <div class="panel-card">
-        <div class="panel-title">
-          <h3>Let's Connect</h3>
-        </div>
-        <div class="contact-item">
-          <span class="icon"><i class="fas fa-envelope"></i></span>
-          <div>
-            <p class="item-label">Email</p>
-            <a href="mailto:mudigondamohansai&#64;gmail.com">mudigondamohansai&#64;gmail.com</a>
-          </div>
-        </div>
-        <div class="contact-item">
-          <span class="icon"><i class="fas fa-phone-alt"></i></span>
-          <div>
-            <p class="item-label">Phone</p>
-            <a href="tel:+917013016332">+91 7013016332</a>
-          </div>
-        </div>
-        <div class="contact-item">
-          <span class="icon"><i class="fas fa-map-marker-alt"></i></span>
-          <div>
-            <p class="item-label">Location</p>
-            <p>Hyderabad, India</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel-card follow-card">
-        <p class="follow-label">Follow Me</p>
-        <div class="social-links">
-          <a href="https://www.linkedin.com/in/mohan-sai-mudigonda/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-          <a href="https://x.com/Mohan_sai0045?t=empaLw2p11FXp0IMJ9agig&s=08" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fab fa-twitter"></i></a>
-          <a href="https://github.com/Mudigonda45" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-          <a href="https://vsco.co/mohansaimudigonda/gallery" target="_blank" rel="noopener noreferrer" aria-label="Photography"><i class="fas fa-camera-retro"></i></a>
-          <a href="https://www.instagram.com/mohan_sai_mudigonda/?r=nametag" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-        </div>
-      </div>
-
-      <div class="panel-card availability-card">
-        <p class="availability-title">Current Availability</p>
-        <p>I'm currently available for new projects and collaborations. Let's discuss your ideas and bring them to life!</p>
-      </div>
+<section class="contact-section" aria-labelledby="contact-title">
+  <div class="contact-shell">
+    <div class="section-heading">
+      <span>Let’s connect</span>
+      <h2 id="contact-title">Have something good in mind?</h2>
+      <p>I’m open to discussing full stack opportunities, collaborations, and ideas worth building.</p>
     </div>
 
-    <div class="contact-form-panel">
-      <div class="form-header">
-        <span>Send Message</span>
-        <h3>Send Message</h3>
+    <div class="contact-grid">
+      <div class="contact-panel">
+        <div class="panel-card contact-details">
+          <h3>Contact details</h3>
+          <div class="contact-item">
+            <span class="icon"><i class="fas fa-envelope" aria-hidden="true"></i></span>
+            <div><p class="item-label">Email</p><a href="mailto:mudigondamohansai&#64;gmail.com">mudigondamohansai&#64;gmail.com</a></div>
+          </div>
+          <div class="contact-item">
+            <span class="icon"><i class="fas fa-phone-alt" aria-hidden="true"></i></span>
+            <div><p class="item-label">Phone</p><a href="tel:+917013016332">+91 7013016332</a></div>
+          </div>
+          <div class="contact-item">
+            <span class="icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></span>
+            <div><p class="item-label">Location</p><p>Hyderabad, India</p></div>
+          </div>
+        </div>
+
+        <div class="panel-card follow-card">
+          <h3>Find me online</h3>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/mohan-sai-mudigonda/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+            <a href="https://github.com/Mudigonda45" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+            <a href="mailto:mudigondamohansai&#64;gmail.com" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+          </div>
+          <p>Open to conversations about software engineering and product development.</p>
+        </div>
       </div>
-      <form (ngSubmit)="submitForm()" class="contact-form">
-        <div class="form-row">
-          <label for="name">Name</label>
-          <input type="text" id="name" [(ngModel)]="name" name="name" required />
+
+      <div class="contact-form-panel">
+        <div class="form-header">
+          <span>Send a message</span>
+          <h3>Tell me what you’re working on.</h3>
         </div>
-        <div class="form-row">
-          <label for="email">Email</label>
-          <input type="email" id="email" [(ngModel)]="email" name="email" required />
-        </div>
-        <div class="form-row">
-          <label for="subject">Subject</label>
-          <input type="text" id="subject" [(ngModel)]="subject" name="subject" placeholder="Project inquiry" />
-        </div>
-        <div class="form-row">
-          <label for="message">Message</label>
-          <textarea id="message" [(ngModel)]="message" name="message" required></textarea>
-        </div>
-        <div class="form-status">
-          <p class="success" *ngIf="successMessage">{{ successMessage }}</p>
-          <p class="error" *ngIf="errorMessage">{{ errorMessage }}</p>
-          <p class="error" *ngIf="gmailScopeError">
-            If you manage this EmailJS account, reconfigure Gmail scopes or follow the guide:
-            <a target="_blank" rel="noreferrer noopener" [href]="emailDocsLink">EmailJS Gmail setup</a>
-          </p>
-          <p *ngIf="gmailScopeError">
-            Or open your mail client to send manually:
-            <button type="button" class="mailto-btn" (click)="openMailClient()">Open Mail Client</button>
-          </p>
-        </div>
-        <button type="submit" [disabled]="loading">{{ loading ? 'Sending...' : 'Send Message' }}</button>
-      </form>
+        <form (ngSubmit)="submitForm()" class="contact-form">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" [(ngModel)]="name" name="name" autocomplete="name" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" [(ngModel)]="email" name="email" autocomplete="email" required />
+          </div>
+          <div class="form-row">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" [(ngModel)]="subject" name="subject" placeholder="Project or opportunity" />
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" [(ngModel)]="message" name="message" rows="5" required></textarea>
+          </div>
+
+          <div class="form-status" aria-live="polite">
+            @if (successMessage) { <p class="success">{{ successMessage }}</p> }
+            @if (errorMessage) { <p class="error">{{ errorMessage }}</p> }
+            @if (gmailScopeError) {
+              <p class="error">If you manage this EmailJS account, reconfigure Gmail scopes or follow the <a target="_blank" rel="noreferrer noopener" [href]="emailDocsLink">EmailJS Gmail setup guide</a>.</p>
+              <p class="manual-email">You can also <button type="button" class="mailto-btn" (click)="openMailClient()">open your mail client</button> to send the message manually.</p>
+            }
+          </div>
+
+          <button type="submit" [disabled]="loading">{{ loading ? 'Sending…' : 'Send message' }} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+        </form>
+      </div>
     </div>
   </div>
 </section>

@@ -9,13 +9,11 @@ import { NavbarComponent } from "./navbar/navbar.component";
 import { ContactComponent } from "./contact/contact.component";
 import { HomeComponent } from "./home/home.component";
 import { ServicesComponent } from "./services/services.component";
-import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-root',
   standalone: true,
   imports: [
-    CommonModule,
     FooterComponent,
     SkillsComponent,
     ProjectsComponent,

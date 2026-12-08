@@ -1,4 +1,3 @@
-import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
 
 interface Education {
@@ -12,8 +11,7 @@ interface Education {
   selector: 'app-education',
   standalone: true,
   templateUrl: './education.component.html',
-  styleUrls: ['./education.component.css'],
-  imports:[CommonModule]
+  styleUrls: ['./education.component.css']
 })
 export class EducationComponent {
   educationDetails: Education[] = [
