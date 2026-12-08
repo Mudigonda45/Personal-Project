@@ -5,7 +5,7 @@
     <div class="section-heading">
       <span>Technical Toolkit</span>
       <h2>Skills & Expertise</h2>
-      <p>Modern full stack development with Java, Spring Boot, Angular, testing, DevOps, and cloud fundamentals.</p>
+      <p>Full stack development across Java, Spring Boot, Angular, cloud services, and growing hands-on experience with Generative AI APIs.</p>
     </div>
 
     <div class="skills-grid">
@@ -19,18 +19,12 @@
         </div>
 
         <div class="skill-list">
-          <div class="skill-row" *ngFor="let skill of group.skills">
-            <div class="skill-meta">
-              <span>{{ skill.name }}</span>
-              <strong>{{ skill.percentage }}%</strong>
-            </div>
-
-            <div class="skill-track" aria-hidden="true">
-              <div class="skill-fill" [style.width.%]="skill.percentage"></div>
-            </div>
-          </div>
+          <span class="skill-tag" *ngFor="let skill of group.skills">{{ skill }}</span>
         </div>
+
+        <p class="skill-note" *ngIf="group.note">{{ group.note }}</p>
       </article>
     </div>
   </div>
 </section>
+
