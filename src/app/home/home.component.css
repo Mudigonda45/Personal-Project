@@ -22,6 +22,8 @@
   mask-image: linear-gradient(to bottom, #000 5%, transparent 85%);
   content: "";
 }
+.hero-particles { position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: .55; }
+.hero-content, .scroll-cue { position: relative; z-index: 1; }
 .hero-glow { position: absolute; z-index: -1; border-radius: 50%; filter: blur(2px); pointer-events: none; }
 .hero-glow-one { top: 10%; right: -180px; width: 450px; height: 450px; background: rgba(13, 148, 136, 0.12); }
 .hero-glow-two { bottom: -220px; left: 12%; width: 420px; height: 420px; background: rgba(59, 130, 246, 0.1); }
