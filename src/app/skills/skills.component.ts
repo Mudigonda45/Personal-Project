@@ -4,12 +4,8 @@ import { Component } from '@angular/core';
 interface SkillGroup {
   title: string;
   icon: string;
-  skills: Skill[];
-}
-
-interface Skill {
-  name: string;
-  percentage: number;
+  skills: string[];
+  note?: string;
 }
 
 @Component({
@@ -24,61 +20,72 @@ export class SkillsComponent {
       title: 'Languages',
       icon: 'fa-solid fa-code',
       skills: [
-        { name: 'Java', percentage: 90 },
-        { name: 'SQL', percentage: 82 },
-        { name: 'JavaScript', percentage: 78 },
-        { name: 'TypeScript', percentage: 84 }
+        'Java',
+        'SQL',
+        'JavaScript',
+        'TypeScript'
       ]
     },
     {
       title: 'Backend',
       icon: 'fa-solid fa-server',
       skills: [
-        { name: 'Spring Boot', percentage: 88 },
-        { name: 'Spring Data JPA', percentage: 84 },
-        { name: 'Hibernate', percentage: 82 }
+        'Spring Boot',
+        'Spring Data JPA',
+        'Hibernate'
       ]
     },
     {
       title: 'Frontend',
       icon: 'fa-solid fa-laptop-code',
       skills: [
-        { name: 'Angular', percentage: 88 },
-        { name: 'HTML', percentage: 90 },
-        { name: 'CSS', percentage: 84 }
+        'Angular',
+        'HTML',
+        'CSS'
       ]
     },
     {
       title: 'Testing',
       icon: 'fa-solid fa-vial-circle-check',
       skills: [
-        { name: 'JUnit', percentage: 82 },
-        { name: 'Mockito', percentage: 80 },
-        { name: 'Jasmine', percentage: 76 },
-        { name: 'Cypress', percentage: 74 }
+        'JUnit',
+        'Mockito',
+        'Jasmine',
+        'Cypress'
       ]
     },
     {
       title: 'DevOps & Tools',
       icon: 'fa-solid fa-screwdriver-wrench',
       skills: [
-        { name: 'Git', percentage: 88 },
-        { name: 'Jenkins', percentage: 78 },
-        { name: 'CI/CD', percentage: 80 },
-        { name: 'SonarQube', percentage: 76 },
-        { name: 'Insomnia', percentage: 82 }
+        'Git',
+        'Jenkins',
+        'CI/CD',
+        'SonarQube',
+        'Insomnia'
       ]
     },
     {
       title: 'Architecture & Cloud',
       icon: 'fa-solid fa-cloud',
       skills: [
-        { name: 'Microservices', percentage: 84 },
-        { name: 'REST APIs', percentage: 90 },
-        { name: 'AWS Basics', percentage: 72 },
-        { name: 'Agile', percentage: 86 },
-        { name: 'Scrum', percentage: 84 }
+        'Microservices',
+        'REST APIs',
+        'AWS Basics',
+        'Agile',
+        'Scrum'
+      ]
+    },
+    {
+      title: 'AI & Generative AI',
+      icon: 'fa-solid fa-wand-magic-sparkles',
+      note: 'Currently learning and applying these skills in Portfolio Watch.',
+      skills: [
+        'Google Gemini API',
+        'LLM API Integration',
+        'Prompt Design'
       ]
     }
   ];
 }
+
