@@ -7,6 +7,7 @@ interface Project {
   stack: string[];
   description: string[];
   liveUrl?: string;
+  liveLabel?: string;
   githubUrl?: string;
   githubLabel?: string;
   featured?: boolean;
@@ -21,10 +22,24 @@ interface Project {
 export class ProjectsComponent {
   projects: Project[] = [
     {
+      title: 'Portfolio Watch — Stock Portfolio Analytics',
+      type: 'FinTech Analytics Platform',
+      stack: ['Angular', 'TypeScript', 'Cloudflare Workers', 'Cloudflare D1', 'Python', 'Google Gemini', 'GitHub Actions'],
+      featured: true,
+      liveUrl: 'https://portfolio-watch-3gp.pages.dev/',
+      liveLabel: 'Live Demo',
+      description: [
+        'Built a portfolio monitoring platform that combines transaction-ledger data with market prices and financial news.',
+        'Implemented holdings, realized and unrealized profit and loss, dividends, time-weighted returns, and NIFTY 50 / SENSEX comparisons.',
+        'Added portfolio risk analytics, ticker-level performance attribution, quote freshness checks, and an intraday market scanner.',
+        'Integrated a Gemini-powered assistant and automated market-data workflows using Python and GitHub Actions.',
+        'Designed serverless APIs with Cloudflare Workers and Cloudflare D1, with safeguards for missing or stale prices.'
+      ]
+    },
+    {
       title: 'Gradmint Technologies Internship Portal',
       type: 'Live Project',
       stack: ['Angular 20', 'TypeScript', 'EmailJS', 'GitHub Pages', 'GoDaddy DNS'],
-      featured: true,
       liveUrl: 'https://gradminttechnologiespvtltd.com/',
       githubUrl: 'https://github.com/Mudigonda45?tab=repositories',
       githubLabel: 'GradmintTech Repository',
@@ -82,3 +97,4 @@ export class ProjectsComponent {
     }
   ];
 }
+
