@@ -29,7 +29,7 @@
         <div class="project-actions" *ngIf="project.liveUrl || project.githubUrl">
           <a *ngIf="project.liveUrl" [href]="project.liveUrl" target="_blank" rel="noopener noreferrer">
             <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-            Live Website
+            {{ project.liveLabel || 'Live Website' }}
           </a>
 
           <a *ngIf="project.githubUrl" [href]="project.githubUrl" target="_blank" rel="noopener noreferrer">
@@ -41,3 +41,4 @@
     </div>
   </div>
 </section>
+
