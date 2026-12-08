@@ -129,6 +129,7 @@
     font-size: 1rem;
     transition: color 160ms ease, background 160ms ease, border-color 160ms ease, transform 160ms ease;
   }
+  .menu-toggle svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
   .menu-toggle:hover { border-color: #b8ddd4; background: #f2faf7; color: var(--accent-dark); }
   .menu-toggle[aria-expanded="true"] { border-color: #b8ddd4; background: #e5f6f1; color: var(--accent-dark); }
 
